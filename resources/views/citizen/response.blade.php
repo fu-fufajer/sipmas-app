@@ -2,7 +2,7 @@
 
 @section('content')
     @foreach ($response as $item)
-        @if ($item['complaint']['status'] == 'resolved')
+        @if ($item['complaint']['status'] == 'resolved' && $item['complaint']['user']['id'] == Auth::id())
             <div class="card w-75 mx-auto my-5 p-4">
                 <div>
                     <h5>Keluhan Anda</h5>
